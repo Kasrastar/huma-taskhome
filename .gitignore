@@ -27,4 +27,7 @@ node_modules
 test-results
 playwright-report
 
+# Cucumber HTML report (generated locally)
+cucumber-report.html
+
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode
